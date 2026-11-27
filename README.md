@@ -28,7 +28,7 @@ for k in range(1, 51):
 
 ## Conținut
 
-**128 de metode în 16 limbaje/aplicații + π**, fiecare cu 50 de repetări × 4.000.000 de cifre 0..9 (6.400 de fișiere de ~1,7 MB comprimat, aproximativ 10 GB în total):
+**128 de metode în 17 limbaje/aplicații + π**, fiecare cu 50 de repetări × 4.000.000 de cifre 0..9 (6.450 de fișiere de ~1,7 MB comprimat, inclusiv π, aproximativ 10 GB în total):
 
 Python 14 · R 11 · Java 10 · Excel 9 · PHP 9 · C++ 8 · JavaScript 8 · Mathematica 8 · Rust 8 · C# 7 · Go 7 · Julia 7 · C 6 · Ruby 5 · F# 4 · Octave 4 · Perl 3 · π 1 (50 de blocuri).
 
