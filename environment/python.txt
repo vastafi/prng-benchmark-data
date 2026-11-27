@@ -1,0 +1,9 @@
+# python  (2026-11-27T19:38Z)
+os: Darwin 27.2.0 arm64
+cpu: Apple M2 Pro
+$ python3 --version
+Python 3.9.6
+$ python3 -c 'import numpy;print("numpy",numpy.__version__)'
+numpy 2.0.2
+$ python3 -c 'import random;print("stdlib random")'
+stdlib random

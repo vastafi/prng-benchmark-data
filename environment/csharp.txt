@@ -1,0 +1,5 @@
+# csharp  (2026-11-27T19:38Z)
+os: Darwin 27.2.0 arm64
+cpu: Apple M2 Pro
+$ dotnet --version
+11.0.100

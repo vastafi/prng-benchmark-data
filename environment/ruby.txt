@@ -1,0 +1,5 @@
+# ruby  (2026-11-27T19:38Z)
+os: Darwin 27.2.0 arm64
+cpu: Apple M2 Pro
+$ ruby --version
+ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin26]

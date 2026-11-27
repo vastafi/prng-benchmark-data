@@ -1,0 +1,9 @@
+# pi  (2026-11-27T19:38Z)
+os: Darwin 27.2.0 arm64
+cpu: Apple M2 Pro
+$ python3 --version
+Python 3.9.6
+$ python3 -c 'import mpmath;print(mpmath.__version__)'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'mpmath'

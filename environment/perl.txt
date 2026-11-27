@@ -1,0 +1,8 @@
+# perl  (2026-11-27T19:38Z)
+os: Darwin 27.2.0 arm64
+cpu: Apple M2 Pro
+$ perl -v
+
+This is perl 5, version 34, subversion 1 (v5.34.1) built for darwin-thread-multi-2level
+(with 2 registered patches, see perl -V for more detail)
+
