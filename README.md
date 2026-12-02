@@ -14,7 +14,7 @@ environment/<limbaj>.txt                               # versiunile limbajului/b
 tools/validate.py                                      # validare pe fișiere decomprimate
 ```
 
-`rep_kk` = repetarea `kk` (1..50); `seed = kk` la metodele cu seed (`seeded=True`). La π, `rep_k` = zecimalele `(k-1)·4.000.000+1 … k·4.000.000`.
+`rep_kk` = repetarea `kk` (1..50); `seed = kk` la metodele cu seed (`seeded=True`), cu o excepție: `cpp/minstd_rand_uid` folosește `seed = 48271^(kk·⌊(2^31−2)/50⌋) mod (2^31−1)`, ca repetările să nu se suprapună (perioada generatorului e 2^31−2). La π, `rep_k` = zecimalele `(k-1)·4.000.000+1 … k·4.000.000`.
 
 ## Citire
 
